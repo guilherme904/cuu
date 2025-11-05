@@ -1,10 +1,10 @@
 const display=document.querySelector(".display span");
 
-const buttons=document.querySelectorAll("buttons button");
+const buttons=document.querySelectorAll(".buttons button,#igual");
 
 let currentInput="";
 
-button.forEach(button=>{
+buttons.forEach(button=>{
     button.addEventListener('click',()=>{
         const buttonText=button.textContent;
 

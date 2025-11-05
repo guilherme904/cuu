@@ -1,6 +1,6 @@
 
 body{
-    background-color: #5b3991;
+    background: linear-gradient( rgb(11, 11, 180), rgb(168, 6, 6),rgb(175, 18, 175));
     display: flex;
     justify-content: center;
     align-items: center;
@@ -42,4 +42,8 @@ button{
 }
 button:active{
     transform: scale(0.95);
+}
+#igual{
+    width: 300px;
+    margin-top: 15px;
 }
